@@ -33,7 +33,7 @@ This repository is the canonical plain-Markdown playbook and Jekyll website for 
 ## 3. Deployment & DNS Context
 
 - **Domain:** `seattlebuilds.ai` (Cloudflare zone `970333943521204256e0b46c4a687c29`, account `abronow`, nameservers `elma.ns.cloudflare.com` / `sean.ns.cloudflare.com`).
-- **Hosting:** Ready for GitHub Pages (`.github/workflows/pages.yml` + `CNAME`) or Cloudflare Pages (`bundle exec jekyll build`, output `_site`).
+- **Hosting:** Cloudflare Pages project `seattlebuilds-ai`, deployed automatically on pushes to `main` via `.github/workflows/deploy.yml` (`bundle exec jekyll build` → `wrangler pages deploy _site`).
 - **Local Verification (WSL):** Run `bundle install && bundle exec jekyll build` (or `bundle exec jekyll serve`) before pushing layout/CSS/config changes.
 
 ---

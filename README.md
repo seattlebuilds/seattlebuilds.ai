@@ -37,9 +37,8 @@ JEKYLL_ENV=production bundle exec jekyll build
 
 ## Deployment
 
-- **GitHub Pages:** `.github/workflows/pages.yml` builds and deploys automatically on pushes to `main` (paired with `CNAME` for `seattlebuilds.ai`).
-- **Cloudflare Pages (alternative):** Connect this repo with build command `bundle exec jekyll build` and output directory `_site`.
-- **DNS:** Managed on Cloudflare (`seattlebuilds.ai`).
+- **Cloudflare Pages:** `.github/workflows/deploy.yml` builds the Jekyll site (`JEKYLL_ENV=production bundle exec jekyll build`) and deploys `_site/` to Cloudflare Pages project `seattlebuilds-ai` via Wrangler on pushes to `main`.
+- **DNS:** Managed on Cloudflare (`seattlebuilds.ai` and `www.seattlebuilds.ai` proxied to `seattlebuilds-ai.pages.dev`).
 
 ---
 

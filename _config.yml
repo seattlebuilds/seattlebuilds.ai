@@ -19,6 +19,7 @@ plugins:
   - jekyll-sitemap
 
 exclude:
+  - .agents/
   - Gemfile
   - Gemfile.lock
   - README.md

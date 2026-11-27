@@ -8,14 +8,18 @@ Live site: **[https://seattlebuilds.ai](https://seattlebuilds.ai)**
 
 ## Local Development
 
-This site is built with standard **Jekyll 4** and plain Markdown files.
+This site is built with standard **Jekyll 4** and plain Markdown files (recommended in WSL / Linux or macOS with Ruby 3.3+):
 
 ```bash
 bundle install
 bundle exec jekyll serve
 ```
 
-Then preview locally at `http://localhost:4000`.
+Then preview locally at `http://localhost:4000`. To run a production build check:
+
+```bash
+JEKYLL_ENV=production bundle exec jekyll build
+```
 
 ---
 
@@ -27,13 +31,30 @@ Then preview locally at `http://localhost:4000`.
 - `adopt.md` — Link-and-Override adoption guide and starter `CONTRIBUTING.md` (`/adopt/`)
 - `community.md` — SURF Incubator, Seattle Secure AI Alliance, and participating spaces (`/community/`)
 - `_layouts/default.html` &amp; `assets/css/style.css` — WCAG AAA PNW editorial layout and styling
+- `.agents/` — Agent instructions (`AGENTS.md`, `GEMINI.md`), excluded from Jekyll builds
 
 ---
 
-## Contributing
+## Deployment
+
+- **GitHub Pages:** `.github/workflows/pages.yml` builds and deploys automatically on pushes to `main` (paired with `CNAME` for `seattlebuilds.ai`).
+- **Cloudflare Pages (alternative):** Connect this repo with build command `bundle exec jekyll build` and output directory `_site`.
+- **DNS:** Managed on Cloudflare (`seattlebuilds.ai`).
+
+---
+
+## Working Across Environments
+
+We pass changes cleanly via Git between local dev/build environments (e.g., WSL) and editorial/docs sessions:
+
+1. `git pull --rebase origin main` before starting a change.
+2. Keep commits small and scoped (`docs:`, `style:`, `infra:`, `feat:`).
+3. Keep [seattlebuilds/.github](https://github.com/seattlebuilds/.github) templates aligned whenever the 14-term vocabulary or default cadences change.
+
+---
+
+## Contributing &amp; License
 
 This repo follows its own rules! See [seattlebuilds/.github/CONTRIBUTING.md](https://github.com/seattlebuilds/.github/blob/main/CONTRIBUTING.md) and open a **Design Discussion** or **Request for Feedback** before making large structural edits.
-
-## License
 
 Playbook prose in this repository is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. See [LICENSE](LICENSE).

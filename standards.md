@@ -2,7 +2,7 @@
 layout: default
 title: Standards & Defaults
 permalink: /standards/
-description: Calm Async baseline defaults for triage cadence, review windows, seasonal quiet periods, and sunset norms.
+description: Steady Pace Defaults for triage cadence, review windows, seasonal quiet periods, and sunset norms.
 ---
 
 # Standards &amp; Defaults
@@ -11,11 +11,11 @@ description: Calm Async baseline defaults for triage cadence, review windows, se
   Healthy volunteer projects don't run on heroics. They run on predictable defaults that protect maintainer attention and respect contributor time.
 </p>
 
-Unless a participating project explicitly overrides these values in its local `CONTRIBUTING.md`, these **Calm Async Defaults** apply.
+Unless a participating project explicitly overrides these values in its local `CONTRIBUTING.md`, these **Steady Pace Defaults** apply.
 
 ---
 
-## Calm Async Baseline
+## Steady Pace Defaults
 
 | Practice | Default Standard | Why It Matters |
 | :--- | :--- | :--- |

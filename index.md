@@ -4,11 +4,13 @@ title: Home
 description: Open-source standards and volunteer engineering practices for Seattle builders, mentors, and the Seattle Secure AI Alliance community.
 ---
 
-# Calm, sustainable open source—built in Seattle.
+# Build steady. Build to last.
 
 <p class="lead">
-  SeattleBuilds is a Standards &amp; Playbook Hub for organizing open-source and volunteer technical contributions across projects hosted out of SURF Incubator and centered on the Seattle Secure AI Alliance community.
+  SeattleBuilds is a Standards &amp; Playbook Hub for open-source and volunteer technical work out of SURF Incubator and the Seattle Secure AI Alliance.
 </p>
+
+Go ahead and move fast and break your toys somewhere else. We're building systems, practices, skills, and community meant to hold up—for as long as it takes.
 
 Good volunteer projects rarely stall because people stopped caring. They stall because expectations stayed unspoken.
 
@@ -54,5 +56,5 @@ SeattleBuilds doesn't host your application code. Your repositories stay in thei
 Instead, we publish the shared playbook here and give you thin, copy-pasteable GitHub templates. You link back to `seattlebuilds.ai` for the shared vocabulary and override only what's local to your project: your maintainers, your onboarding link, and your cadence.
 
 <div class="callout">
-  <p><strong>Where to go next:</strong> Read the <a href="/vocabulary/">14-term Operating Vocabulary</a>, check our <a href="/standards/">Calm Async Standards &amp; Defaults</a>, grab the drop-in templates on <a href="/adopt/">Adopt</a>, or browse participating spaces in the <a href="/community/">Community Directory</a>.</p>
+  <p><strong>Where to go next:</strong> Read the <a href="/vocabulary/">14-term Operating Vocabulary</a>, check our <a href="/standards/">Steady Pace Defaults</a>, grab the drop-in templates on <a href="/adopt/">Adopt</a>, or browse participating spaces in the <a href="/community/">Community Directory</a>.</p>
 </div>

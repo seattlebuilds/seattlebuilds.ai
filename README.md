@@ -27,7 +27,7 @@ JEKYLL_ENV=production bundle exec jekyll build
 
 - `index.md` — Playbook manifesto and 4-stage contributor arc
 - `vocabulary.md` — The 14-term Operating Vocabulary (`/vocabulary/`)
-- `standards.md` — Calm Async defaults and *Working in Public* sustainability framing (`/standards/`)
+- `standards.md` — Steady Pace Defaults and *Working in Public* sustainability framing (`/standards/`)
 - `adopt.md` — Link-and-Override adoption guide and starter `CONTRIBUTING.md` (`/adopt/`)
 - `community.md` — SURF Incubator, Seattle Secure AI Alliance, and participating spaces (`/community/`)
 - `_layouts/default.html` &amp; `assets/css/style.css` — WCAG AAA PNW editorial layout and styling

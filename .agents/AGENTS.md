@@ -9,7 +9,7 @@ This repository is the canonical plain-Markdown playbook and Jekyll website for 
 - **Role:** Standards & Playbook Hub only. Actual application code lives in separate orgs (`tuesday.sh`, `SureThingNet`, SURF Incubator cohort repos, personal repos).
 - **Adoption Model:** **Link-and-Override**. Participating repos link to `seattlebuilds.ai` for the shared 14-term operating vocabulary and override only local values (maintainers, onboarding link, cadence) in their own `CONTRIBUTING.md`.
 - **Intake Channel:** Project-level only. Do **not** add centralized booking links or chat-server invites to `seattlebuilds.ai`; each participating project declares its own onboarding link locally.
-- **Calm Async Defaults:**
+- **Steady Pace Defaults:**
   - **Triage Cadence:** Weekly
   - **Review Windows:** 3–5 business days
   - **Quiet Periods:** Explicit seasonal pauses (e.g., *No Dev December*)
@@ -25,7 +25,7 @@ This repository is the canonical plain-Markdown playbook and Jekyll website for 
 - **Stack:** Jekyll 4 (`_config.yml`, `Gemfile`, plain Markdown pages, custom `_layouts/default.html` and `assets/css/style.css`). Keep `.agents/` in `_config.yml` `exclude:`.
 - **WCAG AAA Contrast:** Body text `>= 7.0:1`, headings `>= 4.5:1`. Never use mid-greys lighter than `#475569` on light backgrounds. Keep explicit Rouge `.highlight` token overrides intact.
 - **Navigation & Layout:** Keep `id="top"` on `<body id="top">` (never on sticky `<header>`). Keep `.primary-nav` strictly for site-local pages and outbound links (`GitHub ↗`) in `.header-actions`.
-- **Voice & Copy:** Direct, grounded, human prose—short paragraphs (1–3 sentences), active voice with contractions, gender-inclusive defaults, zero corporate jargon (*synergy, leverage, ecosystem, seamlessly*).
+- **Voice & Copy (`SeattleBuilds` Persona):** *Build steady. Build to last.*—the antithesis to "move fast and break things." Direct, grounded human prose with quiet grit (1–3 sentence paragraphs, active voice with contractions, gender-inclusive defaults, zero corporate jargon). Keep **steady** and **Steady Pace Defaults** in headlines and named standards (never use *"calm"* in headlines or standard titles, though *"calm"* is fine naturally in inline body copy).
 - **Line Endings:** Always write LF (`\n`), never CRLF (`\r\n`).
 
 ---
@@ -47,4 +47,4 @@ Two agent environments collaborate on this repo via Git:
 **Rules of engagement:**
 1. Always `git pull --rebase origin main` before starting new work.
 2. Prefer small, focused commits (or short-lived feature branches like `docs/...` or `infra/...`) with clear messages so handoffs between sessions stay conflict-free.
-3. Keep `seattlebuilds/.github` templates in sync whenever the 14-term vocabulary or Calm Async defaults change.
+3. Keep `seattlebuilds/.github` templates in sync whenever the 14-term vocabulary or Steady Pace Defaults change.

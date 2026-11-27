@@ -1,0 +1,26 @@
+title: SeattleBuilds
+tagline: Open-source standards and volunteer engineering practices built in Seattle.
+description: >-
+  A Standards & Playbook Hub for organizing open-source and volunteer technical
+  contributions across SURF Incubator and the Seattle Secure AI Alliance community.
+url: "https://seattlebuilds.ai"
+baseurl: ""
+
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - vendor/

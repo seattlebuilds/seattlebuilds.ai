@@ -18,6 +18,8 @@ Someone opens a massive pull request nobody asked for. A maintainer feels guilty
 
 Inspired by Nadia Eghbal's *Working in Public* and years of hands-on community organizing at SURF Incubator, SeattleBuilds treats **maintainer attention as the scarce resource**. When norms, cadences, and boundaries are written down in plain English, contributors ship better work and maintainers keep their sanity.
 
+Everything here rests on three principles—**[Clarity, Craft, and Courage](/philosophy/)**: strip away AI hype and unspoken expectations to see systems as they truly are, honor functional honesty over vanity, and finish bounded work that holds up long after launch day.
+
 ---
 
 ## How the Four-Stage Contributor Arc Works
@@ -56,5 +58,5 @@ SeattleBuilds doesn't host your application code. Your repositories stay in thei
 Instead, we publish the shared playbook here and give you thin, copy-pasteable GitHub templates. You link back to `seattlebuilds.ai` for the shared vocabulary and override only what's local to your project: your maintainers, your onboarding link, and your cadence.
 
 <div class="callout">
-  <p><strong>Where to go next:</strong> Read the <a href="/vocabulary/">14-term Operating Vocabulary</a>, check our <a href="/standards/">Steady Pace Defaults</a>, grab the drop-in templates on <a href="/adopt/">Adopt</a>, or browse participating spaces in the <a href="/community/">Community Directory</a>.</p>
+  <p><strong>Where to go next:</strong> Read the <a href="/philosophy/">Philosophy</a> (Clarity, Craft, Courage), learn the <a href="/vocabulary/">14-term Operating Vocabulary</a>, check our <a href="/standards/">Steady Pace Defaults</a>, grab the drop-in templates on <a href="/adopt/">Adopt</a>, or browse participating spaces in the <a href="/community/">Community Directory</a>.</p>
 </div>

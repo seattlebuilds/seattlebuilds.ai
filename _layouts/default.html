@@ -20,6 +20,7 @@
 
       <nav class="primary-nav" aria-label="Primary navigation">
         <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Playbook</a>
+        <a href="{{ '/philosophy/' | relative_url }}" {% if page.url == '/philosophy/' %}aria-current="page"{% endif %}>Philosophy</a>
         <a href="{{ '/vocabulary/' | relative_url }}" {% if page.url == '/vocabulary/' %}aria-current="page"{% endif %}>Vocabulary</a>
         <a href="{{ '/standards/' | relative_url }}" {% if page.url == '/standards/' %}aria-current="page"{% endif %}>Standards</a>
         <a href="{{ '/adopt/' | relative_url }}" {% if page.url == '/adopt/' %}aria-current="page"{% endif %}>Adopt</a>

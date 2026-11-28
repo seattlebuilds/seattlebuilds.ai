@@ -6,7 +6,8 @@ This repository is the canonical plain-Markdown playbook and Jekyll website for 
 
 ## 1. Locked Architectural Decisions
 
-- **Role:** Standards & Playbook Hub only. Actual application code lives in separate orgs (`tuesday.sh`, `SureThingNet`, SURF Incubator cohort repos, personal repos).
+- **Role:** Standards & Playbook Hub only. Actual application code lives in separate orgs (`tuesday.sh`, `SureThingNet`, SURF Incubator cohort repos, personal repos). Personal social media series (e.g., short-form reviews) link into `seattlebuilds.ai` rather than being hosted here.
+- **Philosophical Core:** Anchored in **Clarity, Craft, and Courage** and functional honesty (*Meditations* 3.2 / *epigennēmata*)—stripping away vanity and AI hype to see systems as they truly are and build durable things that work. See `/philosophy/`.
 - **Adoption Model:** **Link-and-Override**. Participating repos link to `seattlebuilds.ai` for the shared 14-term operating vocabulary and override only local values (maintainers, onboarding link, cadence) in their own `CONTRIBUTING.md`.
 - **Intake Channel:** Project-level only. Do **not** add centralized booking links or chat-server invites to `seattlebuilds.ai`; each participating project declares its own onboarding link locally.
 - **Steady Pace Defaults:**
